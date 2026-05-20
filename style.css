@@ -1,0 +1,114 @@
+:root {
+    --bg-color: #051f2b;
+    --card-bg: #0c0701;
+    --accent-color: #80e40f;
+    --text-main: #f7f1f1;
+    --text-muted: #f8f2f2;
+    --danger: #cf6679;
+    --success: #03dac6;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    min-height: 100vh;
+}
+
+.navbar-custom {
+    background: var(--card-bg);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.card-task {
+    background: var(--card-bg);
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 12px;
+    padding: 1.25rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin-bottom: 1rem;
+}
+
+.card-task:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+
+.task-completed {
+    opacity: 0.6;
+    text-decoration: line-through;
+    border-left: 4px solid var(--success);
+}
+
+.task-pending {
+    border-left: 4px solid var(--accent-color);
+}
+
+.floating-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: var(--accent-color);
+    color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    box-shadow: 0 4px 20px rgba(187, 134, 252, 0.4);
+    cursor: pointer;
+    transition: scale 0.2s;
+    border: none;
+    z-index: 1000;
+}
+
+.floating-btn:hover {
+    transform: scale(1.1);
+}
+
+.search-box {
+    background: var(--card-bg);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: white;
+    border-radius: 25px;
+    padding: 10px 20px;
+}
+
+.search-box:focus {
+    background: var(--card-bg);
+    border-color: var(--accent-color);
+    box-shadow: none;
+    color: white;
+}
+
+.auth-card {
+    background: var(--card-bg);
+    border-radius: 16px;
+    padding: 2.5rem;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 10px 30px rgba(197, 22, 22, 0.5);
+}
+
+.btn-outline-custom {
+    border: 1px solid var(--accent-color);
+    color: var(--accent-color);
+}
+
+.btn-outline-custom:hover {
+    background: var(--accent-color);
+    color: #d80c0c;
+}
+
+.filter-link {
+    color: var(--text-muted);
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: 500;
+}
+.filter-link.active {
+    color: var(--accent-color);
+}
